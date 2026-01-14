@@ -1,0 +1,9 @@
+name: root_coordinator
+instruction: "Route math tasks to math_expert and search tasks to researcher."
+agents:
+  - name: math_expert
+    tools:
+      - code_execution: {}
+  - name: researcher
+    tools:
+      - google_search: {}
